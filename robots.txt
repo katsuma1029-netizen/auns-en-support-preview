@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://auns-en-support.com/sitemap.xml
